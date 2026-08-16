@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 240" width="100%" height="100%">
+  <defs>
+    <style>
+      .logo-text {
+        font-family: 'Cinzel', 'Playfair Display', 'Georgia', serif;
+        font-size: 64px;
+        font-weight: 500;
+        fill: currentColor;
+        letter-spacing: 2px;
+      }
+      .logo-subtext {
+        font-family: 'Cinzel', 'Playfair Display', 'Georgia', serif;
+        font-size: 25px;
+        font-weight: 400;
+        fill: currentColor;
+        letter-spacing: 6px;
+      }
+      .logo-path {
+        fill: none;
+        stroke: currentColor;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+
+  <g class="logo-group">
+    <!-- SCALE OF JUSTICE (balanced on top of the pillar) -->
+    <!-- Center Stand -->
+    <rect x="71" y="42" width="4" height="28" fill="currentColor" />
+    
+    <!-- Balance Beam -->
+    <path d="M26,50 Q73,43 120,50" class="logo-path" stroke-width="3" />
+    <!-- Small knobs at the end of the beam -->
+    <circle cx="26" cy="50" r="2.5" fill="currentColor" />
+    <circle cx="120" cy="50" r="2.5" fill="currentColor" />
+    
+    <!-- Left Scale Pan -->
+    <line x1="26" y1="50" x2="12" y2="82" class="logo-path" stroke-width="1" />
+    <line x1="26" y1="50" x2="40" y2="82" class="logo-path" stroke-width="1" />
+    <path d="M8,82 L44,82 Q26,94 8,82 Z" fill="currentColor" opacity="0.9" />
+
+    <!-- Right Scale Pan -->
+    <line x1="120" y1="50" x2="106" y2="82" class="logo-path" stroke-width="1" />
+    <line x1="120" y1="50" x2="134" y2="82" class="logo-path" stroke-width="1" />
+    <path d="M102,82 L138,82 Q120,94 102,82 Z" fill="currentColor" opacity="0.9" />
+
+    <!-- GREEK PILLAR (Replacing/forming the 'L') -->
+    <!-- Capital Top -->
+    <rect x="52" y="70" width="42" height="6" rx="1.5" fill="currentColor" />
+    <rect x="56" y="76" width="34" height="6" rx="1" fill="currentColor" />
+    
+    <!-- Shaft (Fluted columns) -->
+    <!-- 4 individual vertical pillars with transparent spacing -->
+    <rect x="60" y="82" width="4" height="74" fill="currentColor" />
+    <rect x="68" y="82" width="4" height="74" fill="currentColor" />
+    <rect x="76" y="82" width="4" height="74" fill="currentColor" />
+    <rect x="84" y="82" width="4" height="74" fill="currentColor" />
+
+    <!-- Pillar Base / L Corner Base -->
+    <rect x="56" y="156" width="34" height="6" rx="1" fill="currentColor" />
+    <rect x="52" y="162" width="42" height="8" rx="1.5" fill="currentColor" />
+
+    <!-- EXTENDED UNDERLINE (Extending from the pillar base) -->
+    <!-- Starts at x=52 (pillar base) and runs to x=540, with a right end tick up -->
+    <path d="M52,168 L540,168 L540,158" class="logo-path" stroke-width="5" />
+
+    <!-- TEXT "AWSMITHS" (L is the pillar on the left) -->
+    <text x="110" y="152" class="logo-text">AWSMITHS</text>
+
+    <!-- SUBTEXT "Advocates & Solicitors" -->
+    <!-- Centered under the underline (total underline width is 52 to 540 = 488, center is 296) -->
+    <text x="296" y="206" class="logo-subtext" text-anchor="middle">ADVOCATES &amp; SOLICITORS</text>
+  </g>
+</svg>
